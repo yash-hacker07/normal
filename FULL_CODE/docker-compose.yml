@@ -1,11 +1,11 @@
 services:
   backend:
     build:
-      context: ./FULL_CODE/backend-trueclaim
+      context: ./backend-trueclaim
       dockerfile: Dockerfile
     container_name: trueclaim-backend
     env_file:
-      - ${RETURNIQ_ENV_FILE:-./FULL_CODE/backend-trueclaim/.env}
+      - ${RETURNIQ_ENV_FILE:-./backend-trueclaim/.env}
     environment:
       RETURNIQ_HOST: 0.0.0.0
       RETURNIQ_PORT: 8000
@@ -14,9 +14,9 @@ services:
       RETURNIQ_R2_DATA_DIR: /data
       RETURNIQ_R2_SUBMISSION_DIR: /submission
     volumes:
-      - ./FULL_CODE/backend-trueclaim/models:/app/models:ro
-      - ./FULL_CODE/data:/data:ro
-      - ./submission:/submission:ro
+      - ./backend-trueclaim/models:/app/models:ro
+      - ./data:/data:ro
+      - ../submission:/submission:ro
     ports:
       - "127.0.0.1:${RETURNIQ_PORT:-8000}:8000"
     healthcheck:

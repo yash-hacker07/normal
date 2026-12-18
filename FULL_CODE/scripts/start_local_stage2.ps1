@@ -6,8 +6,9 @@ param(
 )
 
 $ErrorActionPreference = "Stop"
-$RepoRoot = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
-$BackendDir = Join-Path $RepoRoot "FULL_CODE\backend-trueclaim"
+$FullCodeDir = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
+$RepoRoot = (Resolve-Path (Join-Path $FullCodeDir "..")).Path
+$BackendDir = Join-Path $FullCodeDir "backend-trueclaim"
 $PythonExe = Join-Path $BackendDir ".venv\Scripts\python.exe"
 $N8nFolder = Join-Path $RepoRoot ".n8n-local"
 $BackendStdoutLog = Join-Path $N8nFolder "backend.stdout.log"
@@ -75,7 +76,7 @@ if ($Publish) {
 }
 
 Write-Host "Provisioning Stage-2 workflow into $N8nFolder..."
-node (Join-Path $RepoRoot "scripts\provision_n8n.mjs")
+node (Join-Path $PSScriptRoot "provision_n8n.mjs")
 if ($LASTEXITCODE -ne 0) {
     throw "n8n workflow provisioning failed (exit code $LASTEXITCODE)."
 }

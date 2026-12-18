@@ -1,11 +1,11 @@
 """Safe live external integration smoke tests for TrueClaim / ReturnIQ Stage-2 deployment.
 
-Usage (from repository root d:\\TrueClaim-AI):
-  .\\FULL_CODE\\backend-trueclaim\\.venv\\Scripts\\python.exe scripts\\smoke_test_external.py --check groq
-  .\\FULL_CODE\\backend-trueclaim\\.venv\\Scripts\\python.exe scripts\\smoke_test_external.py --check supabase
-  .\\FULL_CODE\\backend-trueclaim\\.venv\\Scripts\\python.exe scripts\\smoke_test_external.py --check migration003
-  .\\FULL_CODE\\backend-trueclaim\\.venv\\Scripts\\python.exe scripts\\smoke_test_external.py --check n8n --org-id org_demo
-  .\\FULL_CODE\\backend-trueclaim\\.venv\\Scripts\\python.exe scripts\\smoke_test_external.py --check all
+Usage (from repository root):
+  .\\FULL_CODE\\backend-trueclaim\\.venv\\Scripts\\python.exe FULL_CODE\\scripts\\smoke_test_external.py --check groq
+  .\\FULL_CODE\\backend-trueclaim\\.venv\\Scripts\\python.exe FULL_CODE\\scripts\\smoke_test_external.py --check supabase
+  .\\FULL_CODE\\backend-trueclaim\\.venv\\Scripts\\python.exe FULL_CODE\\scripts\\smoke_test_external.py --check migration003
+  .\\FULL_CODE\\backend-trueclaim\\.venv\\Scripts\\python.exe FULL_CODE\\scripts\\smoke_test_external.py --check n8n --org-id org_demo
+  .\\FULL_CODE\\backend-trueclaim\\.venv\\Scripts\\python.exe FULL_CODE\\scripts\\smoke_test_external.py --check all
 
 Safety guarantees:
 - Never prints or logs secret values (keys, JWT secrets, shared secrets, webhook tokens).
@@ -26,8 +26,9 @@ import uuid
 
 import httpx
 
-REPO_ROOT = Path(__file__).resolve().parent.parent
-BACKEND_DIR = REPO_ROOT / "FULL_CODE" / "backend-trueclaim"
+FULL_CODE_DIR = Path(__file__).resolve().parent.parent
+REPO_ROOT = FULL_CODE_DIR.parent
+BACKEND_DIR = FULL_CODE_DIR / "backend-trueclaim"
 if str(BACKEND_DIR) not in sys.path:
     sys.path.insert(0, str(BACKEND_DIR))
 
@@ -290,6 +291,7 @@ def main() -> int:
     args = parser.parse_args()
 
     _load_env_file_defaults(REPO_ROOT / ".env.docker")
+    _load_env_file_defaults(FULL_CODE_DIR / ".env.docker")
     settings = Settings(_env_file=BACKEND_DIR / ".env")
 
     targets = ["groq", "supabase", "migration003", "n8n"] if args.check == "all" else [args.check]

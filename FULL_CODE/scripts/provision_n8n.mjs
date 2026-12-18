@@ -2,6 +2,10 @@ import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
 
 function clean(v) {
   return v === undefined || v === null ? '' : String(v).trim();
@@ -13,7 +17,9 @@ function resolveWorkflowPath(args) {
   const envPath = clean(process.env.TRUECLAIM_WORKFLOW_TEMPLATE);
   if (envPath) return path.resolve(envPath);
   const candidates = [
+    path.resolve(__dirname, '..', 'workflows', 'stage2_escalation_resolution_agent.json'),
     path.resolve(process.cwd(), 'workflows', 'stage2_escalation_resolution_agent.json'),
+    path.resolve(process.cwd(), 'FULL_CODE', 'workflows', 'stage2_escalation_resolution_agent.json'),
     '/opt/trueclaim/workflows/stage2_escalation_resolution_agent.json',
   ];
   for (const c of candidates) {
