@@ -1,11 +1,11 @@
 services:
   backend:
     build:
-      context: ./backend-trueclaim
+      context: ./backend-returniq
       dockerfile: Dockerfile
-    container_name: trueclaim-backend
+    container_name: returniq-backend
     env_file:
-      - ${RETURNIQ_ENV_FILE:-./backend-trueclaim/.env}
+      - ${RETURNIQ_ENV_FILE:-./backend-returniq/.env}
     environment:
       RETURNIQ_HOST: 0.0.0.0
       RETURNIQ_PORT: 8000
@@ -14,7 +14,7 @@ services:
       RETURNIQ_R2_DATA_DIR: /data
       RETURNIQ_R2_SUBMISSION_DIR: /submission
     volumes:
-      - ./backend-trueclaim/models:/app/models:ro
+      - ./backend-returniq/models:/app/models:ro
       - ./data:/data:ro
       - ../submission:/submission:ro
     ports:
@@ -27,15 +27,15 @@ services:
       start_period: 25s
     restart: unless-stopped
     networks:
-      - trueclaim_net
+      - returniq_net
 
   n8n:
     image: docker.n8n.io/n8nio/n8n:2.31.6
-    container_name: trueclaim-n8n
+    container_name: returniq-n8n
     depends_on:
       backend:
         condition: service_healthy
-    entrypoint: ["/bin/sh", "/opt/trueclaim/scripts/n8n-entrypoint.sh"]
+    entrypoint: ["/bin/sh", "/opt/returniq/scripts/n8n-entrypoint.sh"]
     environment:
       N8N_HOST: ${N8N_HOST:-localhost}
       N8N_PORT: 5678
@@ -60,8 +60,8 @@ services:
       RETURNIQ_N8N_BACKEND_BEARER_TOKEN: ${RETURNIQ_N8N_BACKEND_BEARER_TOKEN:-}
     volumes:
       - n8n_data:/home/node/.n8n
-      - ./workflows:/opt/trueclaim/workflows:ro
-      - ./scripts:/opt/trueclaim/scripts:ro
+      - ./workflows:/opt/returniq/workflows:ro
+      - ./scripts:/opt/returniq/scripts:ro
     ports:
       - "127.0.0.1:${N8N_PORT:-5678}:5678"
     healthcheck:
@@ -72,11 +72,11 @@ services:
       start_period: 30s
     restart: unless-stopped
     networks:
-      - trueclaim_net
+      - returniq_net
 
 volumes:
   n8n_data:
 
 networks:
-  trueclaim_net:
+  returniq_net:
     driver: bridge

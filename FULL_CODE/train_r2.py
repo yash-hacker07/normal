@@ -5,7 +5,7 @@ Reads R2 dataset files from FULL_CODE/data/, engineers strictly causal features 
 needed domain, behavioral, size-chart, and multilingual Hinglish/Hindi/English NLP features),
 evaluates on a strict temporal validation split using evaluate.py, trains the final 4-class
 CatBoost model + TF-IDF NLP artifact, exports backend artifacts to
-FULL_CODE/backend-trueclaim/models/, and writes validated submission files to ../submission/.
+FULL_CODE/backend-returniq/models/, and writes validated submission files to ../submission/.
 
 Usage (from FULL_CODE/ or repo root):
     python FULL_CODE/train_r2.py
@@ -36,7 +36,7 @@ FULL_CODE_DIR = Path(__file__).resolve().parent
 REPO_ROOT = FULL_CODE_DIR.parent
 DATA_DIR = FULL_CODE_DIR / "data"
 SUBMISSION_DIR = REPO_ROOT / "submission"
-MODELS_DIR = FULL_CODE_DIR / "backend-trueclaim" / "models"
+MODELS_DIR = FULL_CODE_DIR / "backend-returniq" / "models"
 
 if str(FULL_CODE_DIR) not in sys.path:
     sys.path.insert(0, str(FULL_CODE_DIR))

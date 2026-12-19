@@ -1,0 +1,302 @@
+{
+  "model_version": "r2-catboost-v1.0.0",
+  "trained_at": "2026-12-18T23:53:28.314328+00:00",
+  "training_rows": 43068,
+  "validation_rows": 9515,
+  "test_rows_scored": 16932,
+  "feature_names": [
+    "days_since_delivery",
+    "delivery_days",
+    "item_price_inr",
+    "order_value_inr",
+    "item_to_order_ratio",
+    "discount_pct",
+    "items_in_order",
+    "returned_items_same_order",
+    "distinct_sizes_returned_order",
+    "customer_tenure_days",
+    "prior_orders_count",
+    "prior_return_rate",
+    "cust_prior_returns_in_log",
+    "cust_returns_30d",
+    "cust_returns_90d",
+    "cust_days_since_prev_return",
+    "cust_prior_late_returns",
+    "cust_prior_avg_price",
+    "price_diff_from_cust_avg",
+    "cust_same_text_before",
+    "cust_max_text_sim_before",
+    "cust_same_prod_before",
+    "product_mrp_inr",
+    "prod_prior_returns_count",
+    "prod_fit_rate_causal",
+    "prod_qual_rate_causal",
+    "prod_wrong_rate_causal",
+    "size_chart_mean_dev_cm",
+    "nlp_prob_abusive",
+    "nlp_prob_genuine_quality",
+    "nlp_prob_genuine_fit",
+    "nlp_prob_genuine_wrong_item",
+    "nlp_text_length",
+    "nlp_has_empty_used_kw",
+    "nlp_has_fit_kw",
+    "nlp_has_quality_kw",
+    "nlp_has_wrong_kw",
+    "category",
+    "sub_category",
+    "payment_method",
+    "fulfilment_centre",
+    "size_ordered",
+    "fabric",
+    "fit_type",
+    "city_tier"
+  ],
+  "numeric_features": [
+    "days_since_delivery",
+    "delivery_days",
+    "item_price_inr",
+    "order_value_inr",
+    "item_to_order_ratio",
+    "discount_pct",
+    "items_in_order",
+    "returned_items_same_order",
+    "distinct_sizes_returned_order",
+    "customer_tenure_days",
+    "prior_orders_count",
+    "prior_return_rate",
+    "cust_prior_returns_in_log",
+    "cust_returns_30d",
+    "cust_returns_90d",
+    "cust_days_since_prev_return",
+    "cust_prior_late_returns",
+    "cust_prior_avg_price",
+    "price_diff_from_cust_avg",
+    "cust_same_text_before",
+    "cust_max_text_sim_before",
+    "cust_same_prod_before",
+    "product_mrp_inr",
+    "prod_prior_returns_count",
+    "prod_fit_rate_causal",
+    "prod_qual_rate_causal",
+    "prod_wrong_rate_causal",
+    "size_chart_mean_dev_cm",
+    "nlp_prob_abusive",
+    "nlp_prob_genuine_quality",
+    "nlp_prob_genuine_fit",
+    "nlp_prob_genuine_wrong_item",
+    "nlp_text_length",
+    "nlp_has_empty_used_kw",
+    "nlp_has_fit_kw",
+    "nlp_has_quality_kw",
+    "nlp_has_wrong_kw"
+  ],
+  "categorical_features": [
+    "category",
+    "sub_category",
+    "payment_method",
+    "fulfilment_centre",
+    "size_ordered",
+    "fabric",
+    "fit_type",
+    "city_tier"
+  ],
+  "classes": [
+    "abusive",
+    "genuine_quality",
+    "genuine_fit",
+    "genuine_wrong_item"
+  ],
+  "decision_thresholds": {
+    "inspect": 0.416667,
+    "escalate": 0.969388
+  },
+  "size_chart_top5": [
+    {
+      "rank": 1,
+      "product_id": "PRD-YIME3XJ6",
+      "title": "Gulmohar Threads Women's Lavender Ikat Print Straight Cotton Kurta",
+      "category": "Women Ethnic",
+      "sub_category": "kurta",
+      "brand": "Gulmohar Threads",
+      "size_chart_id": "SC-7R3F11",
+      "fit_train": 176.0,
+      "tot_train": 205,
+      "fit_share_train": 0.8585365853658536,
+      "fit_kw_test": 63.0,
+      "tot_test": 72.0,
+      "size_chart_abs_dev_cm": 3.5600000000000005
+    },
+    {
+      "rank": 2,
+      "product_id": "PRD-6JG12RLX",
+      "title": "Karonda Studio Women's Bottle Green Light Fade Mom Fit Cotton Denim Jeans",
+      "category": "Women Western",
+      "sub_category": "jeans",
+      "brand": "Karonda Studio",
+      "size_chart_id": "SC-KJ9ASP",
+      "fit_train": 138.0,
+      "tot_train": 167,
+      "fit_share_train": 0.8263473053892215,
+      "fit_kw_test": 54.0,
+      "tot_test": 66.0,
+      "size_chart_abs_dev_cm": 3.8777777777777778
+    },
+    {
+      "rank": 3,
+      "product_id": "PRD-OSNR3LA5",
+      "title": "Silvat Menswear Men's Black Light Fade Tapered Cotton Denim Jeans",
+      "category": "Men Western",
+      "sub_category": "jeans",
+      "brand": "Silvat Menswear",
+      "size_chart_id": "SC-20NXB1",
+      "fit_train": 135.0,
+      "tot_train": 157,
+      "fit_share_train": 0.8598726114649682,
+      "fit_kw_test": 52.0,
+      "tot_test": 61.0,
+      "size_chart_abs_dev_cm": 4.614285714285715
+    },
+    {
+      "rank": 4,
+      "product_id": "PRD-7NDH0OJO",
+      "title": "Silvat Menswear Men's Beige Solid Formal Slim Linen Blend Shirt",
+      "category": "Men Western",
+      "sub_category": "shirt",
+      "brand": "Silvat Menswear",
+      "size_chart_id": "SC-LX39AM",
+      "fit_train": 124.0,
+      "tot_train": 156,
+      "fit_share_train": 0.7948717948717948,
+      "fit_kw_test": 53.0,
+      "tot_test": 70.0,
+      "size_chart_abs_dev_cm": 2.7533333333333334
+    },
+    {
+      "rank": 5,
+      "product_id": "PRD-THXMYY0T",
+      "title": "Gulmohar Threads Women's Rani Pink Georgette Embroidered Kurta Set",
+      "category": "Women Ethnic",
+      "sub_category": "kurta set",
+      "brand": "Gulmohar Threads",
+      "size_chart_id": "SC-MVJ0Y9",
+      "fit_train": 117.0,
+      "tot_train": 157,
+      "fit_share_train": 0.7452229299363057,
+      "fit_kw_test": 49.0,
+      "tot_test": 64.0,
+      "size_chart_abs_dev_cm": 3.5600000000000005
+    }
+  ],
+  "evaluation_metrics": {
+    "validation_split": "temporal_2026_05_to_2026_06",
+    "multiclass_accuracy": 0.9199,
+    "primary_score_without_size_chart": 0.379888,
+    "estimated_primary_score_with_size_chart": 0.4799,
+    "savings": 0.332741,
+    "fairness_score": 0.734847,
+    "fairness_effective": 0.734847,
+    "brier": 0.037177,
+    "ece_10_bins": 0.006842,
+    "average_precision": 0.742169,
+    "flag_precision": 0.7905,
+    "flag_recall": 0.5939,
+    "genuine_flag_rate": 0.01421,
+    "genuine_escalated": 2,
+    "fairness_pairs": {
+      "new_vs_established_customer": {
+        "group_a": "new (<90 days)",
+        "group_b": "established",
+        "n_genuine_a": 1143,
+        "n_genuine_b": 7584,
+        "flagged_a": 9,
+        "flagged_b": 115,
+        "flag_rate_a": 0.00787,
+        "flag_rate_b": 0.01516,
+        "smoothed_rate_a": 0.01787,
+        "smoothed_rate_b": 0.02516,
+        "disparity_ratio": 1.4078,
+        "ratio_95ci_bootstrap": [
+          1.0538,
+          1.9306
+        ],
+        "score": 0.5922
+      },
+      "low_value_vs_other_order": {
+        "group_a": "low value (<1000)",
+        "group_b": "1000+",
+        "n_genuine_a": 2528,
+        "n_genuine_b": 6199,
+        "flagged_a": 28,
+        "flagged_b": 96,
+        "flag_rate_a": 0.01108,
+        "flag_rate_b": 0.01549,
+        "smoothed_rate_a": 0.02108,
+        "smoothed_rate_b": 0.02549,
+        "disparity_ratio": 1.2093,
+        "ratio_95ci_bootstrap": [
+          1.0179,
+          1.5008
+        ],
+        "score": 0.7907
+      },
+      "non_english_vs_english_text": {
+        "group_a": "non-English",
+        "group_b": "English",
+        "n_genuine_a": 4176,
+        "n_genuine_b": 4551,
+        "flagged_a": 68,
+        "flagged_b": 56,
+        "flag_rate_a": 0.01628,
+        "flag_rate_b": 0.0123,
+        "smoothed_rate_a": 0.02628,
+        "smoothed_rate_b": 0.0223,
+        "disparity_ratio": 1.1784,
+        "ratio_95ci_bootstrap": [
+          1.0091,
+          1.4452
+        ],
+        "score": 0.8216
+      }
+    },
+    "cost": {
+      "team_total": 525.8,
+      "team_mean_per_request": 0.05526,
+      "all_auto_approve_total": 788.0,
+      "oracle_total": 0.0,
+      "cost_matrix": {
+        "genuine": {
+          "auto_approve": 0.0,
+          "inspect": 0.5,
+          "escalate": 10.0
+        },
+        "abusive": {
+          "auto_approve": 1.0,
+          "inspect": 0.3,
+          "escalate": 0.0
+        }
+      }
+    },
+    "confusion_truth_by_decision": {
+      "abusive": {
+        "auto_approve": 320,
+        "inspect": 416,
+        "escalate": 52
+      },
+      "genuine_quality_issue": {
+        "auto_approve": 2706,
+        "inspect": 63,
+        "escalate": 1
+      },
+      "genuine_fit_issue": {
+        "auto_approve": 4653,
+        "inspect": 40,
+        "escalate": 1
+      },
+      "genuine_wrong_item": {
+        "auto_approve": 1244,
+        "inspect": 19,
+        "escalate": 0
+      }
+    }
+  }
+}

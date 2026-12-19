@@ -8,7 +8,7 @@ param(
 $ErrorActionPreference = "Stop"
 $FullCodeDir = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 $RepoRoot = (Resolve-Path (Join-Path $FullCodeDir "..")).Path
-$BackendDir = Join-Path $FullCodeDir "backend-trueclaim"
+$BackendDir = Join-Path $FullCodeDir "backend-returniq"
 $PythonExe = Join-Path $BackendDir ".venv\Scripts\python.exe"
 $N8nFolder = Join-Path $RepoRoot ".n8n-local"
 $BackendStdoutLog = Join-Path $N8nFolder "backend.stdout.log"

@@ -1,11 +1,11 @@
-"""Safe live external integration smoke tests for TrueClaim / ReturnIQ Stage-2 deployment.
+"""Safe live external integration smoke tests for ReturnIQ Stage-2 deployment.
 
 Usage (from repository root):
-  .\\FULL_CODE\\backend-trueclaim\\.venv\\Scripts\\python.exe FULL_CODE\\scripts\\smoke_test_external.py --check groq
-  .\\FULL_CODE\\backend-trueclaim\\.venv\\Scripts\\python.exe FULL_CODE\\scripts\\smoke_test_external.py --check supabase
-  .\\FULL_CODE\\backend-trueclaim\\.venv\\Scripts\\python.exe FULL_CODE\\scripts\\smoke_test_external.py --check migration003
-  .\\FULL_CODE\\backend-trueclaim\\.venv\\Scripts\\python.exe FULL_CODE\\scripts\\smoke_test_external.py --check n8n --org-id org_demo
-  .\\FULL_CODE\\backend-trueclaim\\.venv\\Scripts\\python.exe FULL_CODE\\scripts\\smoke_test_external.py --check all
+  .\\FULL_CODE\\backend-returniq\\.venv\\Scripts\\python.exe FULL_CODE\\scripts\\smoke_test_external.py --check groq
+  .\\FULL_CODE\\backend-returniq\\.venv\\Scripts\\python.exe FULL_CODE\\scripts\\smoke_test_external.py --check supabase
+  .\\FULL_CODE\\backend-returniq\\.venv\\Scripts\\python.exe FULL_CODE\\scripts\\smoke_test_external.py --check migration003
+  .\\FULL_CODE\\backend-returniq\\.venv\\Scripts\\python.exe FULL_CODE\\scripts\\smoke_test_external.py --check n8n --org-id org_demo
+  .\\FULL_CODE\\backend-returniq\\.venv\\Scripts\\python.exe FULL_CODE\\scripts\\smoke_test_external.py --check all
 
 Safety guarantees:
 - Never prints or logs secret values (keys, JWT secrets, shared secrets, webhook tokens).
@@ -28,7 +28,7 @@ import httpx
 
 FULL_CODE_DIR = Path(__file__).resolve().parent.parent
 REPO_ROOT = FULL_CODE_DIR.parent
-BACKEND_DIR = FULL_CODE_DIR / "backend-trueclaim"
+BACKEND_DIR = FULL_CODE_DIR / "backend-returniq"
 if str(BACKEND_DIR) not in sys.path:
     sys.path.insert(0, str(BACKEND_DIR))
 
@@ -162,7 +162,7 @@ def _check_migration003(settings: Settings) -> dict[str, object]:
             "hint": (
                 None
                 if all_ok
-                else "Apply FULL_CODE/backend-trueclaim/configs/migrations/003_stage2_n8n_escalations.sql in Supabase SQL Editor."
+                else "Apply FULL_CODE/backend-returniq/configs/migrations/003_stage2_n8n_escalations.sql in Supabase SQL Editor."
             ),
         }
     except Exception as exc:
@@ -185,7 +185,7 @@ def _check_n8n_e2e(backend_url: str, n8n_url: str, org_id: str) -> dict[str, obj
 
     backend_base = backend_url.rstrip("/")
     n8n_base = n8n_url.rstrip("/")
-    webhook_url = f"{n8n_base}/webhook/trueclaim/escalation"
+    webhook_url = f"{n8n_base}/webhook/returniq/escalation"
     smoke_suffix = uuid.uuid4().hex[:8].upper()
     smoke_ret = f"RET-SMOKE-{smoke_suffix}"
 
@@ -279,7 +279,7 @@ def _check_n8n_e2e(backend_url: str, n8n_url: str, org_id: str) -> dict[str, obj
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="TrueClaim Stage-2 external integration smoke tests.")
+    parser = argparse.ArgumentParser(description="ReturnIQ Stage-2 external integration smoke tests.")
     parser.add_argument(
         "--check",
         choices=["groq", "supabase", "migration003", "n8n", "all"],

@@ -1,6 +1,8 @@
-# R2 submission requirements: exclude datasets, downloaded/trained models, secrets, and local dependencies
+# R2 submission requirements: exclude raw datasets, secrets, and local dependencies
 data/
-models/
+!/FULL_CODE/frontend-returniq/returniq-frontend/src/data/
+!FULL_CODE/backend-returniq/models/
+!FULL_CODE/backend-returniq/models/*
 .env
 .env.*
 !.env.example

@@ -1,10 +1,10 @@
 {
-  "name": "TrueClaim – Autonomous Stage-2 Escalation Resolution Agent",
+  "name": "ReturnIQ – Autonomous Stage-2 Escalation Resolution Agent",
   "nodes": [
     {
       "parameters": {
         "httpMethod": "POST",
-        "path": "trueclaim/escalation",
+        "path": "returniq/escalation",
         "authentication": "headerAuth",
         "responseMode": "responseNode",
         "options": {}
@@ -20,8 +20,8 @@
       "webhookId": "bfccb191-b0cf-4f26-be2c-7bc20c0495d4",
       "credentials": {
         "httpHeaderAuth": {
-          "id": "trueclaim-webhook-header-auth",
-          "name": "TrueClaim Escalation Webhook Auth"
+          "id": "returniq-webhook-header-auth",
+          "name": "ReturnIQ Escalation Webhook Auth"
         }
       }
     },
@@ -232,8 +232,8 @@
       "onError": "continueRegularOutput",
       "credentials": {
         "httpHeaderAuth": {
-          "id": "trueclaim-backend-service-auth",
-          "name": "TrueClaim FastAPI Service Auth"
+          "id": "returniq-backend-service-auth",
+          "name": "ReturnIQ FastAPI Service Auth"
         }
       }
     },

@@ -14,13 +14,13 @@ function clean(v) {
 function resolveWorkflowPath(args) {
   const idx = args.indexOf('--workflow');
   if (idx !== -1 && args[idx + 1]) return path.resolve(args[idx + 1]);
-  const envPath = clean(process.env.TRUECLAIM_WORKFLOW_TEMPLATE);
+  const envPath = clean(process.env.RETURNIQ_WORKFLOW_TEMPLATE);
   if (envPath) return path.resolve(envPath);
   const candidates = [
     path.resolve(__dirname, '..', 'workflows', 'stage2_escalation_resolution_agent.json'),
     path.resolve(process.cwd(), 'workflows', 'stage2_escalation_resolution_agent.json'),
     path.resolve(process.cwd(), 'FULL_CODE', 'workflows', 'stage2_escalation_resolution_agent.json'),
-    '/opt/trueclaim/workflows/stage2_escalation_resolution_agent.json',
+    '/opt/returniq/workflows/stage2_escalation_resolution_agent.json',
   ];
   for (const c of candidates) {
     if (fs.existsSync(c)) return c;
@@ -124,8 +124,8 @@ function main() {
   // Build n8n credentials payload in temporary folder and delete immediately after import
   const credentials = [
     {
-      id: 'trueclaim-webhook-header-auth',
-      name: 'TrueClaim Escalation Webhook Auth',
+      id: 'returniq-webhook-header-auth',
+      name: 'ReturnIQ Escalation Webhook Auth',
       type: 'httpHeaderAuth',
       data: {
         name: webhookHeaderName,
@@ -133,8 +133,8 @@ function main() {
       },
     },
     {
-      id: 'trueclaim-backend-service-auth',
-      name: 'TrueClaim FastAPI Service Auth',
+      id: 'returniq-backend-service-auth',
+      name: 'ReturnIQ FastAPI Service Auth',
       type: 'httpHeaderAuth',
       data: {
         name: backendCredHeaderName,
@@ -143,7 +143,7 @@ function main() {
     },
   ];
 
-  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'trueclaim-n8n-prov-'));
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'returniq-n8n-prov-'));
   const tmpCreds = path.join(tmpDir, 'credentials.json');
   const tmpWf = path.join(tmpDir, 'workflow.json');
 
