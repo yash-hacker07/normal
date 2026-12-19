@@ -1,0 +1,162 @@
+{"timestamp": "2026-12-19T00:07:24.952552+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_5398e2b4641849d0", "message": "HTTP GET /health -> 200 (1.17 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.17}}
+{"timestamp": "2026-12-19T00:07:40.326011+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_5247950999f34e46", "message": "HTTP GET /health -> 200 (1.94 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.94}}
+{"timestamp": "2026-12-19T00:07:55.779300+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_4b5ddb20145240b1", "message": "HTTP GET /health -> 200 (1.62 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.62}}
+{"timestamp": "2026-12-19T00:08:11.213356+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_de4bec166af34dde", "message": "HTTP GET /health -> 200 (1.27 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.27}}
+{"timestamp": "2026-12-19T00:08:26.618272+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_91369fb975f34a89", "message": "HTTP GET /health -> 200 (1.83 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.83}}
+{"timestamp": "2026-12-19T00:08:42.047040+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_cee71ea8eec341d5", "message": "HTTP GET /health -> 200 (1.45 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.45}}
+{"timestamp": "2026-12-19T00:08:57.643483+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_0ed8ad7ee2fa4d33", "message": "HTTP GET /health -> 200 (1.97 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.97}}
+{"timestamp": "2026-12-19T00:09:13.097133+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_b521b48989904304", "message": "HTTP GET /health -> 200 (1.55 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.55}}
+{"timestamp": "2026-12-19T00:09:28.459044+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_fee7162cdcee4e34", "message": "HTTP GET /health -> 200 (1.16 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.16}}
+{"timestamp": "2026-12-19T00:09:43.901035+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_9791ce3891f04672", "message": "HTTP GET /health -> 200 (2.49 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 2.49}}
+{"timestamp": "2026-12-19T00:09:59.321805+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_548c50e1561a4379", "message": "HTTP GET /health -> 200 (1.44 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.44}}
+{"timestamp": "2026-12-19T00:10:14.937571+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_54d9912f727440df", "message": "HTTP GET /health -> 200 (2.11 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 2.11}}
+{"timestamp": "2026-12-19T00:10:25.839889+00:00", "level": "WARNING", "logger": "app.core.exceptions", "request_id": "req_5e94ef99ce304c36", "message": "Domain error: n8n workflow 'n8nwf_1176b13336334822' was not found for organization 'org_demo'. (RESOURCE_NOT_FOUND)", "extra": {"error_code": "RESOURCE_NOT_FOUND", "details": {}}}
+{"timestamp": "2026-12-19T00:10:25.840220+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_5e94ef99ce304c36", "message": "HTTP POST /api/v1/escalations/automate -> 404 (3.26 ms)", "extra": {"http_method": "POST", "path": "/api/v1/escalations/automate", "status_code": 404, "duration_ms": 3.26}}
+{"timestamp": "2026-12-19T00:10:30.401617+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_f066e975f3024096", "message": "HTTP GET /health -> 200 (1.67 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.67}}
+{"timestamp": "2026-12-19T00:10:45.873883+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_3651fb3f6c684ed0", "message": "HTTP GET /health -> 200 (1.72 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.72}}
+{"timestamp": "2026-12-19T00:11:01.319299+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_34d8a1e347e246ab", "message": "HTTP GET /health -> 200 (1.89 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.89}}
+{"timestamp": "2026-12-19T00:11:14.411288+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_a75586b12ba34341", "message": "HTTP GET /api/v1/escalations/n8n/workflows -> 200 (3.90 ms)", "extra": {"http_method": "GET", "path": "/api/v1/escalations/n8n/workflows", "status_code": 200, "duration_ms": 3.9}}
+{"timestamp": "2026-12-19T00:11:16.787106+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_216d3d2e94674f74", "message": "HTTP GET /health -> 200 (1.51 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.51}}
+{"timestamp": "2026-12-19T00:11:32.234666+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_f2e89e1c48dd4237", "message": "HTTP GET /health -> 200 (1.70 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.7}}
+{"timestamp": "2026-12-19T00:11:39.121049+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_383bb86b1a5e45fe", "message": "HTTP GET /openapi.json -> 200 (3.95 ms)", "extra": {"http_method": "GET", "path": "/openapi.json", "status_code": 200, "duration_ms": 3.95}}
+{"timestamp": "2026-12-19T00:11:47.800320+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_bec2c95c624b4fda", "message": "HTTP GET /health -> 200 (1.84 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.84}}
+{"timestamp": "2026-12-19T00:12:00.284260+00:00", "level": "INFO", "logger": "app.core.exceptions", "request_id": "req_8b7df7df1c594764", "message": "Request validation failed", "extra": {"errors": [{"type": "missing", "loc": ["body"], "msg": "Field required", "input": null}]}}
+{"timestamp": "2026-12-19T00:12:00.284685+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_8b7df7df1c594764", "message": "HTTP POST /api/v1/escalations/n8n/import -> 422 (4.72 ms)", "extra": {"http_method": "POST", "path": "/api/v1/escalations/n8n/import", "status_code": 422, "duration_ms": 4.72}}
+{"timestamp": "2026-12-19T00:12:03.184056+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_53d9713774d2499c", "message": "HTTP GET /health -> 200 (1.40 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.4}}
+{"timestamp": "2026-12-19T00:12:05.034475+00:00", "level": "INFO", "logger": "app.core.exceptions", "request_id": "req_34fc27d3269a42fa", "message": "Request validation failed", "extra": {"errors": [{"type": "missing", "loc": ["body"], "msg": "Field required", "input": null}]}}
+{"timestamp": "2026-12-19T00:12:05.034788+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_34fc27d3269a42fa", "message": "HTTP POST /api/v1/escalations/n8n/import -> 422 (1.99 ms)", "extra": {"http_method": "POST", "path": "/api/v1/escalations/n8n/import", "status_code": 422, "duration_ms": 1.99}}
+{"timestamp": "2026-12-19T00:12:18.568869+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_9e1d8971126c4404", "message": "HTTP GET /health -> 200 (1.24 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.24}}
+{"timestamp": "2026-12-19T00:12:34.168480+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_84eb86d5b7e94b66", "message": "HTTP GET /health -> 200 (15.70 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 15.7}}
+{"timestamp": "2026-12-19T00:12:49.644995+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_be85d42cfe4c456e", "message": "HTTP GET /health -> 200 (2.20 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 2.2}}
+{"timestamp": "2026-12-19T00:13:05.082156+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_55f788c6d0b1475a", "message": "HTTP GET /health -> 200 (1.87 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.87}}
+{"timestamp": "2026-12-19T00:13:20.530847+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_ef252eea95674d38", "message": "HTTP GET /health -> 200 (1.90 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.9}}
+{"timestamp": "2026-12-19T00:13:35.988925+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_be37c02c37414f06", "message": "HTTP GET /health -> 200 (1.71 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.71}}
+{"timestamp": "2026-12-19T00:13:51.460228+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_30f4bcc11c904d56", "message": "HTTP GET /health -> 200 (1.56 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.56}}
+{"timestamp": "2026-12-19T00:14:06.944170+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_84ca280d0bb9486c", "message": "HTTP GET /health -> 200 (2.16 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 2.16}}
+{"timestamp": "2026-12-19T00:14:22.462330+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_17149132c7b24767", "message": "HTTP GET /health -> 200 (1.84 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.84}}
+{"timestamp": "2026-12-19T00:14:34.754801+00:00", "level": "INFO", "logger": "app.services.persistence", "request_id": "req_c9bd9da89bdb4ded", "message": "Audit event: n8n_escalate_workflow_imported on n8n_workflow/n8nwf_89aaf6350f5e4ba3", "extra": {"organization_id": "org_demo", "platform": "n8n", "audit_action": "n8n_escalate_workflow_imported"}}
+{"timestamp": "2026-12-19T00:14:34.755854+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_c9bd9da89bdb4ded", "message": "HTTP POST /api/v1/escalations/n8n/import -> 201 (7.29 ms)", "extra": {"http_method": "POST", "path": "/api/v1/escalations/n8n/import", "status_code": 201, "duration_ms": 7.29}}
+{"timestamp": "2026-12-19T00:14:37.894408+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_b137ba9ee8d7473a", "message": "HTTP GET /health -> 200 (1.36 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.36}}
+{"timestamp": "2026-12-19T00:14:53.283361+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_3cc238b7812844b4", "message": "HTTP GET /health -> 200 (1.34 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.34}}
+{"timestamp": "2026-12-19T00:15:08.775195+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_4f21ae7492ce477d", "message": "HTTP GET /health -> 200 (1.53 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.53}}
+{"timestamp": "2026-12-19T00:15:24.207807+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_d4cfe4b8449245b5", "message": "HTTP GET /health -> 200 (1.58 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.58}}
+{"timestamp": "2026-12-19T00:15:39.667802+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_510871712c2e45a2", "message": "HTTP GET /health -> 200 (1.52 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.52}}
+{"timestamp": "2026-12-19T00:15:55.118824+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_b0cec8c8abe343f0", "message": "HTTP GET /health -> 200 (1.26 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.26}}
+{"timestamp": "2026-12-19T00:16:10.527192+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_75b639c016224d7b", "message": "HTTP GET /health -> 200 (1.50 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.5}}
+{"timestamp": "2026-12-19T00:16:26.015831+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_3c1c596247b24847", "message": "HTTP GET /health -> 200 (1.91 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.91}}
+{"timestamp": "2026-12-19T00:16:41.456845+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_4bcb3aefd2764b7e", "message": "HTTP GET /health -> 200 (2.75 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 2.75}}
+{"timestamp": "2026-12-19T00:16:56.909183+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_c866519997934914", "message": "HTTP GET /health -> 200 (1.69 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.69}}
+{"timestamp": "2026-12-19T00:17:12.371932+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_474cf2c719b846bb", "message": "HTTP GET /health -> 200 (1.38 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.38}}
+{"timestamp": "2026-12-19T00:17:27.762268+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_9dd8b0a415f641ba", "message": "HTTP GET /health -> 200 (1.38 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.38}}
+{"timestamp": "2026-12-19T00:17:43.144152+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_1cb3a1412e804c3a", "message": "HTTP GET /health -> 200 (1.86 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.86}}
+{"timestamp": "2026-12-19T00:17:58.602096+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_acbd2bea2d52489d", "message": "HTTP GET /health -> 200 (1.38 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.38}}
+{"timestamp": "2026-12-19T00:18:03.885510+00:00", "level": "INFO", "logger": "app.core.exceptions", "request_id": "req_02b4be3134d542f8", "message": "Request validation failed", "extra": {"errors": [{"type": "extra_forbidden", "loc": ["body", "payload", "order", "items_count"], "msg": "Extra inputs are not permitted", "input": 1}]}}
+{"timestamp": "2026-12-19T00:18:03.886002+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_02b4be3134d542f8", "message": "HTTP POST /api/v1/escalations/automate -> 422 (3.67 ms)", "extra": {"http_method": "POST", "path": "/api/v1/escalations/automate", "status_code": 422, "duration_ms": 3.67}}
+{"timestamp": "2026-12-19T00:18:14.131165+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_61eece4da59b4389", "message": "HTTP GET /health -> 200 (1.58 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.58}}
+{"timestamp": "2026-12-19T00:18:29.536094+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_df5ace11d3ff405b", "message": "HTTP GET /health -> 200 (1.37 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.37}}
+{"timestamp": "2026-12-19T00:18:44.918704+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_1acd8d8c87b447d1", "message": "HTTP GET /health -> 200 (1.97 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.97}}
+{"timestamp": "2026-12-19T00:19:00.327160+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_500a9fe0683f403b", "message": "HTTP GET /health -> 200 (2.00 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 2.0}}
+{"timestamp": "2026-12-19T00:19:15.742530+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_872eea0ae7354aea", "message": "HTTP GET /health -> 200 (1.30 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.3}}
+{"timestamp": "2026-12-19T00:19:31.154997+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_1196f067f4ca41f9", "message": "HTTP GET /health -> 200 (1.45 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.45}}
+{"timestamp": "2026-12-19T00:19:46.618127+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_99a9e5ba878c41c4", "message": "HTTP GET /health -> 200 (1.61 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.61}}
+{"timestamp": "2026-12-19T00:20:02.038497+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_52b8d9833be144b1", "message": "HTTP GET /health -> 200 (1.63 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.63}}
+{"timestamp": "2026-12-19T00:20:17.590490+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_b4e4a6f815fd4847", "message": "HTTP GET /health -> 200 (1.44 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.44}}
+{"timestamp": "2026-12-19T00:20:26.489481+00:00", "level": "ERROR", "logger": "app.core.exceptions", "request_id": "-", "message": "Unhandled server exception: can't compare offset-naive and offset-aware datetimes", "exception": "Traceback (most recent call last):\n  File \"/usr/local/lib/python3.12/site-packages/starlette/middleware/errors.py\", line 164, in __call__\n    await self.app(scope, receive, _send)\n  File \"/usr/local/lib/python3.12/site-packages/fastapi/telemetry/_asgi.py\", line 164, in __call__\n    await self.app(scope, receive, send)\n  File \"/usr/local/lib/python3.12/site-packages/fastapi/_body_limit.py\", line 80, in __call__\n    await self.app(scope, receive, send)\n  File \"/usr/local/lib/python3.12/site-packages/starlette/middleware/base.py\", line 203, in __call__\n    response = await self.dispatch_func(request, call_next)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/app/api/middleware.py\", line 29, in dispatch\n    response = await call_next(request)\n               ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/starlette/middleware/base.py\", line 179, in call_next\n    raise app_exc from app_exc.__cause__ or app_exc.__context__\n  File \"/usr/local/lib/python3.12/site-packages/starlette/middleware/base.py\", line 149, in coro\n    await self.app(scope, receive_or_disconnect, send_no_error)\n  File \"/usr/local/lib/python3.12/site-packages/starlette/middleware/cors.py\", line 91, in __call__\n    await self.simple_response(scope, receive, send, request_headers=headers)\n  File \"/usr/local/lib/python3.12/site-packages/starlette/middleware/cors.py\", line 149, in simple_response\n    await self.app(scope, receive, send)\n  File \"/usr/local/lib/python3.12/site-packages/starlette/middleware/exceptions.py\", line 63, in __call__\n    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)\n  File \"/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py\", line 53, in wrapped_app\n    raise exc\n  File \"/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py\", line 42, in wrapped_app\n    await app(scope, receive, sender)\n  File \"/usr/local/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py\", line 18, in __call__\n    await self.app(scope, receive, send)\n  File \"/usr/local/lib/python3.12/site-packages/starlette/routing.py\", line 683, in __call__\n    await self.middleware_stack(scope, receive, send)\n  File \"/usr/local/lib/python3.12/site-packages/fastapi/routing.py\", line 2965, in app\n    await route.handle(scope, receive, send)\n  File \"/usr/local/lib/python3.12/site-packages/fastapi/routing.py\", line 1922, in handle\n    await self.original_router.handle(scope, receive, send)\n  File \"/usr/local/lib/python3.12/site-packages/fastapi/routing.py\", line 3051, in handle\n    await included_router._handle_selected(scope, receive, send)\n  File \"/usr/local/lib/python3.12/site-packages/fastapi/routing.py\", line 1936, in _handle_selected\n    await route.handle(scope, receive, send)\n  File \"/usr/local/lib/python3.12/site-packages/fastapi/routing.py\", line 1922, in handle\n    await self.original_router.handle(scope, receive, send)\n  File \"/usr/local/lib/python3.12/site-packages/fastapi/routing.py\", line 3051, in handle\n    await included_router._handle_selected(scope, receive, send)\n  File \"/usr/local/lib/python3.12/site-packages/fastapi/routing.py\", line 1951, in _handle_selected\n    await original_route.handle(scope, receive, send)\n  File \"/usr/local/lib/python3.12/site-packages/fastapi/routing.py\", line 1379, in handle\n    await effective_context.app(scope, receive, send)\n  File \"/usr/local/lib/python3.12/site-packages/fastapi/routing.py\", line 179, in app\n    await wrap_app_handling_exceptions(app, request)(scope, receive, send)\n  File \"/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py\", line 53, in wrapped_app\n    raise exc\n  File \"/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py\", line 42, in wrapped_app\n    await app(scope, receive, sender)\n  File \"/usr/local/lib/python3.12/site-packages/fastapi/routing.py\", line 165, in app\n    response = await f(request)\n               ^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/fastapi/routing.py\", line 535, in app\n    solved_result = await solve_dependencies(\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/fastapi/dependencies/utils.py\", line 893, in solve_dependencies\n    ) = await request_body_to_args(  # body_params checked above\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/fastapi/dependencies/utils.py\", line 1332, in request_body_to_args\n    v_, errors_ = _validate_value_with_model_field(\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/fastapi/dependencies/utils.py\", line 934, in _validate_value_with_model_field\n    return field.validate(value, values, loc=loc)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/fastapi/_compat/v2.py\", line 182, in validate\n    self._type_adapter.validate_python(value, from_attributes=True),\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/pydantic/type_adapter.py\", line 410, in validate_python\n    return self.validator.validate_python(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/app/schemas/return_data.py\", line 189, in check_cross_entity_consistency\n    if self.return_request.requested_at < self.order.order_placed_at:\n       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: can't compare offset-naive and offset-aware datetimes"}
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/uvicorn/protocols/http/httptools_impl.py", line 437, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/fastapi/applications.py", line 1222, in __call__
+    await super().__call__(scope, receive, send)
+  File "/usr/local/lib/python3.12/site-packages/starlette/applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/usr/local/lib/python3.12/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/usr/local/lib/python3.12/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/usr/local/lib/python3.12/site-packages/fastapi/telemetry/_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.12/site-packages/fastapi/_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.12/site-packages/starlette/middleware/base.py", line 203, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/api/middleware.py", line 29, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/starlette/middleware/base.py", line 179, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "/usr/local/lib/python3.12/site-packages/starlette/middleware/base.py", line 149, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.12/site-packages/starlette/middleware/cors.py", line 91, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "/usr/local/lib/python3.12/site-packages/starlette/middleware/cors.py", line 149, in simple_response
+    await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.12/site-packages/starlette/routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/usr/local/lib/python3.12/site-packages/fastapi/routing.py", line 2965, in app
+    await route.handle(scope, receive, send)
+  File "/usr/local/lib/python3.12/site-packages/fastapi/routing.py", line 1922, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/usr/local/lib/python3.12/site-packages/fastapi/routing.py", line 3051, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/usr/local/lib/python3.12/site-packages/fastapi/routing.py", line 1936, in _handle_selected
+    await route.handle(scope, receive, send)
+  File "/usr/local/lib/python3.12/site-packages/fastapi/routing.py", line 1922, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/usr/local/lib/python3.12/site-packages/fastapi/routing.py", line 3051, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/usr/local/lib/python3.12/site-packages/fastapi/routing.py", line 1951, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File "/usr/local/lib/python3.12/site-packages/fastapi/routing.py", line 1379, in handle
+    await effective_context.app(scope, receive, send)
+  File "/usr/local/lib/python3.12/site-packages/fastapi/routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.12/site-packages/fastapi/routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/fastapi/routing.py", line 535, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/fastapi/dependencies/utils.py", line 893, in solve_dependencies
+    ) = await request_body_to_args(  # body_params checked above
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/fastapi/dependencies/utils.py", line 1332, in request_body_to_args
+    v_, errors_ = _validate_value_with_model_field(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/fastapi/dependencies/utils.py", line 934, in _validate_value_with_model_field
+    return field.validate(value, values, loc=loc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/fastapi/_compat/v2.py", line 182, in validate
+    self._type_adapter.validate_python(value, from_attributes=True),
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/pydantic/type_adapter.py", line 410, in validate_python
+    return self.validator.validate_python(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/schemas/return_data.py", line 189, in check_cross_entity_consistency
+    if self.return_request.requested_at < self.order.order_placed_at:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: can't compare offset-naive and offset-aware datetimes
+{"timestamp": "2026-12-19T00:20:32.983801+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_f72cf4db8e3c498c", "message": "HTTP GET /health -> 200 (1.90 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.9}}
+{"timestamp": "2026-12-19T00:20:48.393354+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_9a0bf795d4a64f18", "message": "HTTP GET /health -> 200 (2.15 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 2.15}}
+{"timestamp": "2026-12-19T00:21:03.774702+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_f2a39a9df34a4699", "message": "HTTP GET /health -> 200 (1.56 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.56}}
+{"timestamp": "2026-12-19T00:21:19.159624+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_30190a284e694531", "message": "HTTP GET /health -> 200 (1.31 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.31}}
+{"timestamp": "2026-12-19T00:21:34.550787+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_406766ec6c654c5b", "message": "HTTP GET /health -> 200 (1.44 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.44}}
+{"timestamp": "2026-12-19T00:21:50.069705+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_14cfcac3e9d44d22", "message": "HTTP GET /health -> 200 (2.08 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 2.08}}
+{"timestamp": "2026-12-19T00:22:05.481092+00:00", "level": "INFO", "logger": "app.api.middleware", "request_id": "req_28e28a78585b44b0", "message": "HTTP GET /health -> 200 (1.40 ms)", "extra": {"http_method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.4}}
